@@ -1,0 +1,26 @@
+{
+  "name": "GigSafe - 공연자 페이 보호 플랫폼",
+  "short_name": "GigSafe",
+  "description": "연주에만 집중하세요. 정산은 저희가 합니다.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["finance", "music"],
+  "lang": "ko"
+}
